@@ -8,6 +8,9 @@ https://github.com/Flakky/steamworks-extras/wiki/How-to-install
 It collects sales information, traffic, wishlists and reviews. It stores all the data locally in your browser using IndexedDB.
 Only our extension should be able to request this data.
 
+### How can I use an older version of the extension?
+You can download older version of the extension from [Releases](https://github.com/Flakky/steamworks-extras/releases/) page and [install it using developer mode](https://github.com/Flakky/steamworks-extras/wiki/How-to-install).
+
 ***
 ## Technical
 
