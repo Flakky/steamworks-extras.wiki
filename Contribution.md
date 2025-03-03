@@ -13,3 +13,5 @@ SteamworkExtras/
 │─ shared/          # Shared components like reusable functions or modules
 │─ styles/          # CSS stylesheets for popup, options, content and other elements
 ```
+
+TODO
