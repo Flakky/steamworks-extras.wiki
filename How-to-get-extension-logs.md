@@ -1,13 +1,19 @@
-1. Open up the extension popup and press options (the gear icon)
+The extension logs background scripts and page scripts separately.
 
-![image](https://github.com/user-attachments/assets/aa9e174a-4b03-43ba-9874-0a70dbabf2dd)
+## Background script logs
+To export background script logs, you need to open the extension settings page first and then refer to "[How to get a log file]()".
 
-2. On the options screen, press `F12` on your keyboard
-3. Open `Console` tab
-4. Enable all log categories 
+<img width="300" src="https://github.com/user-attachments/assets/940dfa9f-036b-4453-9b49-3e2c47586c58" />
 
-![image](https://github.com/user-attachments/assets/ec476350-eacc-48cd-8cbf-438d067153d4)
+## Content script logs
+To get the log file of a certain page script (such as wishlists, sales, or traffic pages), simply go to the page and export the log file using the instructions from "[How to get a log file]()".
 
-5. Right-click on a log feed and then press `Save as...`
+## How to get a log file
 
-The log file should be saved on your PC.
+To get log file of any page:
+1. Press F12 on your keyboard on a page you want to get logs from
+2. Go to `Console` tab
+3. Press right mouse button somewhere on empty space
+4. Press `Save as...` button. Log file should be downloaded. _In Firefox the save button is called `Save all messages to File`_
+
+<img width="600" src="https://github.com/user-attachments/assets/c58bb3c2-43a8-4ca3-af71-2772b7624448" />
