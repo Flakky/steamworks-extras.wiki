@@ -1,12 +1,12 @@
 The extension logs background scripts and page scripts separately.
 
 ## Background script logs
-To export background script logs, you need to open the extension settings page first and then refer to "[How to get a log file]()".
+To export background script logs, you need to open the extension settings page first and then refer to "[How to get a log file](#How_to_get_a_log_file)".
 
 <img width="300" src="https://github.com/user-attachments/assets/940dfa9f-036b-4453-9b49-3e2c47586c58" />
 
 ## Content script logs
-To get the log file of a certain page script (such as wishlists, sales, or traffic pages), simply go to the page and export the log file using the instructions from "[How to get a log file]()".
+To get the log file of a certain page script (such as wishlists, sales, or traffic pages), simply go to the page and export the log file using the instructions from "[How to get a log file](#How_to_get_a_log_file)".
 
 ## How to get a log file
 
